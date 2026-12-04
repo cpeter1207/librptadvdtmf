@@ -1,3 +1,10 @@
+librptadvdtmf (0.1.0~alpha5-1) unstable; urgency=medium
+
+  * License project-owned source under GPL-2.0-or-later.
+  * Publish an exact Debian package manifest for Raspberry Pi image builds.
+
+ -- Chris Peterson <cpeter1207@users.noreply.github.com>  Fri, 04 Dec 2026 13:31:54 +0000
+
 librptadvdtmf (0.1.0~alpha4-1) unstable; urgency=medium
 
   * Add native 16 kHz detection with source-rate mute coordinates.
